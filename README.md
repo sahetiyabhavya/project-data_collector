@@ -1,108 +1,85 @@
-# Personal Data Collector 
+Readme.md file
 
-A simple Python program that collects basic personal information from the user and displays the **data type** and **memory address** of each value.
+# Data Collector
 
-## 📌 About the Project
+## Subtitle of the Project
 
-This project is made using basic Python concepts such as:
+A simple Python program that collects personal information from the user and displays the entered data along with its data type and memory address.
 
-* `input()`
-* Variables
-* `int`
-* `float`
-* `str`
-* `type()`
-* `id()`
-* `print()`
+## 📌About the Project
 
-The program asks the user for their:
+This project is a beginner-friendly Python program. It asks the user to enter their name, age, height, and favourite number.
 
-* Name
-* Age
-* Height
-* Favourite Number
+The program then displays the collected information and shows:
 
-After collecting the information, it displays the entered values along with their Python data types and memory addresses.
+- The type of each value
+- The memory address of each value
+- An approximate birth year based on the user's age
 
-## 🛠️ Requirements
+## Output
 
-* Python 3.x
-* Any Python IDE such as:
+![programme output] (output.png)
 
-  * IDLE
-  * VS Code
-  * PyCharm
+## Features
 
-## ▶️ How to Run
+- Takes input from the user
+- Stores name, age, height, and favourite number
+- Converts input into appropriate data types
+- Calculates approximate birth year
+- Displays data types using `type()`
+- Displays memory addresses using `id()`
 
-1. Install Python 3.x.
-2. Open the Python file.
-3. Run the program.
-4. Enter the requested information.
-5. The program will display the collected information.
+## Technology Used
 
-## 💻 Example
+- Python 3
+- Python built-in functions: `input()`, `print()`, `type()`, and `id()`
 
-```text
-WELCOME to the Interactive Personal Data Collector
+## How to Run
 
-Enter Your Name: Bhavya
-Enter Your Age: 20
-Enter Your Height: 6.0
-Enter Your Favourite Number: 17
+### Step 1: Install Python
 
-Thank You! Here is information we Collected:
-
-Name: Bhavya
-Type: <class 'str'>
-Memory Address: 2508510157904
-
-Age: 20
-Type: <class 'int'>
-Memory Address: 140722991974104
-
-Height: 6.0
-Type: <class 'float'>
-Memory Address: 2508511675696
-
-Favourite Number: 17
-Type: <class 'int'>
-Memory Address: 140722991974008
-
-Thank You! For using Personal Data Collector
+```bash
+Install Python
 ```
 
-## 📚 Python Concepts Used
+### Step 2: Run the Program
 
-### 1. Input
+Open the terminal or command prompt and run:
 
-The `input()` function is used to take information from the user.
+```bash
+python main.py
+```
 
-### 2. Data Types
+### Step 3: Enter the Information
 
-The project uses basic Python data types:
+The program will ask you to enter:
 
-* `str` → Name
-* `int` → Age and Favourite Number
-* `float` → Height
+1. Your name
+2. Your age
+3. Your height
+4. Your favourite number
 
-### 3. type()
+## Project Structure
 
-The `type()` function is used to find the data type of a variable.
+```text
+Personal-Data-Collector/
+│
+├── main.py
+|__output.png
+└── README.md
+```
 
-### 4. id()
+## Learning Objectives
 
-The `id()` function is used to display the identity/memory-related identifier of an object during that Python run.
+By completing this project, you can learn:
 
-## 🎯 Purpose
+- How to take input in Python
+- How to convert data types
+- How to use variables
+- How to use `type()` and `id()`
+- How to perform simple calculations
+- How to display formatted output
 
-The main purpose of this project is to understand the basics of:
+## Author
 
-* Taking user input
-* Storing data in variables
-* Understanding Python data types
-* Using built-in Python functions
-
-## 👨‍💻 Author
-
-**Bhavya**
+Bhavya

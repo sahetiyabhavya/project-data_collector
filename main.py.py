@@ -15,6 +15,7 @@ print(f"name: {number}, Type: {type(number)}, Memory Address: {id(number)}")
 c_year =2026
 birth_year = c_year - age
 
+print("\n")
 
 print(f"your Birth Year is {birth_year}(Its Based on Your Age {age})")
 
