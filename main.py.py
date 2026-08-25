@@ -15,4 +15,8 @@ print(f"name: {number}, Type: {type(number)}, Memory Address: {id(number)}")
 c_year =2026
 birth_year = c_year - age
 
-print("Thank You! For using Personal Data Collector")
+
+print(f"your Birth Year is {birth_year}(Its Based on Your Age {age})")
+
+
+print("\n", "Thank You! For using Personal Data Collector")
