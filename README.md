@@ -18,7 +18,7 @@ The program then displays the collected information and shows:
 
 ## Output
 
-![programme output] (output.png)
+![programme output](output.png)
 
 ## Features
 
